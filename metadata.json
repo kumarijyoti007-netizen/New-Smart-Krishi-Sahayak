@@ -1,0 +1,6 @@
+{
+  "name": "Smart Krishi Sahayak",
+  "description": "Multilingual digital farming assistant for instant crop disease photo diagnosis, treatment solutions, crop planning, farming cost calculation, weather updates, and government schemes.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
